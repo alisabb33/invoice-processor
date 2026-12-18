@@ -1,6 +1,17 @@
 # Invoice Processor
 
 A locally operated desktop application for automated invoice processing, developed with AI-assisted programming.
+## Application Preview
+
+![Invoice Processor desktop application](Invoice_Processor_Demo_Public.png)
+
+## Sample Deliverables
+
+- [Excel workbook](Sample_Customer_Deliverable.xlsx)
+- [CSV spreadsheet](Sample_Customer_Deliverable.csv)
+
+These examples contain demonstration data only.
+
 
 ## Features
 
