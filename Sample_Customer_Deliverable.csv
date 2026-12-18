@@ -1,0 +1,4 @@
+﻿source_file,invoice_number,date,total_usd,review_status
+demo_001.txt,INV-001,12/01/2026,125.00,Manually verified USD; original: USD assumed for dollar amounts; verify currency
+demo_004.pdf,INV-004,12/08/2026,245.75,Manually verified USD; original: USD assumed for dollar amounts; verify currency
+external_001.pdf,INV-2026-0042,07/15/2026,158.75,Manually verified USD; original: Total due reconciles with subtotal and tax; verify no prior payments
